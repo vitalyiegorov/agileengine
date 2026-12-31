@@ -1,3 +1,5 @@
+[![russia must lose. Ukraine must win. Donate.](https://vitaliiyehorov.dev/ukraine/banner.svg)](https://savelife.in.ua/en/donate-en/)
+
 # AeFrontendTexteditorAngularSkeleton
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 7.2.3.
